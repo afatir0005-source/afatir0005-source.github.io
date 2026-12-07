@@ -5,3 +5,16 @@ archive/
 __lbtest.html
 Thumbs.db
 .DS_Store
+
+# secrets: never commit these
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*service-account*.json
+*oauth*.json
+*token*.json
+secrets/
